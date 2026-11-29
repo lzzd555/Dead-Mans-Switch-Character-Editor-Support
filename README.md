@@ -1,4 +1,4 @@
-# Dead Man's Switch - Character Editor Support
+# The Dead Man's Switch - Character Editor Support
 
 让 [Character Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=1874644848) 能编辑
 《The Dead Man's Switch（失能机关）》及其拓展模组的机械体、合成人：在地图上选中它们再打开
