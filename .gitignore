@@ -9,3 +9,6 @@ Source/obj/
 .idea/
 .vscode/
 *.user
+
+# 工具链本机工作区（发布记录、发行包、缓存），不入库
+.local/
